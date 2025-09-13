@@ -1,0 +1,33 @@
+define gcd (a,b,c: integer d,e: real)
+constants tConst = 98.5
+variables i,j,k : integer
+begin
+	if i mod 15= 0 then
+	begin
+		for j from 10 to 2 
+		begin
+			while j > 10
+			begin
+				gcd 5,6,7,abc, var save
+			end
+			j := 5
+		end
+	end
+	elsif i mod 7 = 5 then
+	begin
+		repeat
+		begin
+			j:= j-15
+		end
+		until j = 0
+		i := 5
+	end
+	else
+	begin
+		while j < 5
+		begin
+			j:=j+1
+		end
+		i := 4
+	end
+end
